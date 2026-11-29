@@ -178,13 +178,29 @@ See [`docs/ADAPTER_INTEGRATION.md`](docs/ADAPTER_INTEGRATION.md) and [`docs/ADAP
 
 ## Installation
 
+For an isolated global CLI install, use **uv** or **pipx**:
+
+```bash
+uv tool install --from git+https://github.com/aspire488/Universal-Engineering-Augmentation.git universal-engineering-augmentation
+# or
+pipx install git+https://github.com/aspire488/Universal-Engineering-Augmentation.git
+```
+
+Then run:
+
+```bash
+uea-verify . --level standard
+```
+
+For development or to run the benchmark harness, clone the repository and install its development extras:
+
 ```bash
 git clone https://github.com/aspire488/Universal-Engineering-Augmentation.git
 cd Universal-Engineering-Augmentation
-pip install -e ".[dev]"
+python -m pip install -e ".[dev]"
 ```
 
-Requirements: Python 3.10+ and Git.
+Requirements: Python 3.10+ and Git. See [the installation guide](docs/INSTALLATION.md) for all verification levels, CLI behaviour, and benchmark instructions. Source-based CLI installation is available now; PyPI publication and a tagged release remain separate steps.
 
 ## Quick start
 
