@@ -2,6 +2,23 @@
 
 UEA requires Python 3.10 or newer and Git.
 
+## One-time PyPI Trusted Publishing setup
+
+Before creating the first `v0.1.0` tag, register this GitHub Actions publisher in your PyPI account:
+
+1. Open [PyPI Trusted Publisher settings](https://pypi.org/manage/account/publishing/).
+2. Add a **GitHub** publisher with these exact values:
+   - PyPI project name: `universal-engineering-augmentation`
+   - Owner: `aspire488`
+   - Repository: `Universal-Engineering-Augmentation`
+   - Workflow filename: `release.yml`
+   - Environment: leave blank (the current workflow does not declare a GitHub environment).
+3. Save the publisher. If the project already exists under your account, configure it from that project's **Manage → Publishing** page instead.
+
+The publisher is pending until the first successful upload; it does not reserve an unused project name. PyPI's first-use flow creates the project when the trusted workflow publishes.
+
+The release workflow already requests GitHub's OIDC `id-token: write` permission and uses the official PyPA publishing action. No PyPI API token or GitHub secret is required.
+
 ## Install from PyPI (after the first successful release)
 
 Once the package has been published, install the CLI with:
