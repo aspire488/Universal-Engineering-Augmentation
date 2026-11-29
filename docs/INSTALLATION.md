@@ -2,6 +2,18 @@
 
 UEA requires Python 3.10 or newer and Git.
 
+## Install from PyPI (after the first successful release)
+
+Once the package has been published, install the CLI with:
+
+```bash
+uv tool install universal-engineering-augmentation
+# or
+pipx install universal-engineering-augmentation
+```
+
+The first PyPI publication is performed by the tagged release workflow using PyPI Trusted Publishing. Until a release is published, use the source-based installation below.
+
 ## Install with uv (recommended)
 
 Install the project from GitHub directly:
