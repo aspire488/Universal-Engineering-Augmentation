@@ -36,6 +36,32 @@ UEA moves repeatable software-engineering work out of probabilistic reasoning an
 
 ---
 
+## Try UEA in under a minute
+
+**Have a Python project? Run UEA against it.** You do not need to switch coding agents or rewrite your workflow.
+
+1. Install the CLI (Python 3.10+ and Git required):
+
+   ```bash
+   uv tool install --from git+https://github.com/aspire488/Universal-Engineering-Augmentation.git universal-engineering-augmentation
+   ```
+
+2. Open the project you want to inspect and run:
+
+   ```bash
+   uea-verify . --level standard
+   ```
+
+3. Inspect the verification evidence. Then try another level: `minimal`, `strict`, `security`, or `full`.
+
+**Prefer not to install globally?** Use the [installation guide](docs/INSTALLATION.md) for pipx and development setup.
+
+[Join the early-tester group / report your first run](https://github.com/aspire488/Universal-Engineering-Augmentation/issues/38) · [Read the CLI guide](docs/CLI.md) · [Browse examples](examples/)
+
+> UEA is public alpha. Try it on a project you can safely inspect, and tell us what worked, what failed, and what was confusing. Token savings are not currently measured, so we do not claim them.
+
+---
+
 ## Why this exists
 
 Coding agents are strongest when they reason about novel problems. They are a poor place to repeatedly re-derive facts that deterministic tools can establish faster and more reliably.
