@@ -56,7 +56,7 @@ UEA moves repeatable software-engineering work out of probabilistic reasoning an
 
 **Prefer not to install globally?** Use the [installation guide](docs/INSTALLATION.md) for pipx and development setup.
 
-[Report a first-run problem](https://github.com/aspire488/Universal-Engineering-Augmentation/issues/new) · [Read the CLI guide](docs/CLI.md) · [Browse examples](examples/)
+[Join the early-tester group / report your first run](https://github.com/aspire488/Universal-Engineering-Augmentation/issues/38) · [Read the CLI guide](docs/CLI.md) · [Browse examples](examples/)
 
 > UEA is public alpha. Try it on a project you can safely inspect, and tell us what worked, what failed, and what was confusing. Token savings are not currently measured, so we do not claim them.
 
